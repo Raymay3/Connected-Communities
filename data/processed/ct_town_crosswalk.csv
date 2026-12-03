@@ -1,0 +1,175 @@
+town_geoid,town_geoid_old,town_name,county_geoid,county_name,planning_region_geoid,planning_region_name
+0912008070,0900108070,Bridgeport town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912023890,0900123890,Easton town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912026620,0900126620,Fairfield town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912048620,0900148620,Monroe town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912074190,0900174190,Stratford town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912077200,0900177200,Trumbull town,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0912000000,0900100000,County subdivisions not defined,09001,Fairfield County,09120,Greater Bridgeport Planning Region
+0914068170,0900168170,Shelton town,09001,Fairfield County,09140,Naugatuck Valley Planning Region
+0919000000,0900100000,County subdivisions not defined,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919056060,0900156060,Norwalk town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919004720,0900104720,Bethel town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919008980,0900108980,Brookfield town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919018500,0900118500,Danbury town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919018850,0900118850,Darien town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919033620,0900133620,Greenwich town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919050580,0900150580,New Canaan town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919050860,0900150860,New Fairfield town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919052980,0900152980,Newtown town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919063970,0900163970,Ridgefield town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919068310,0900168310,Sherman town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919073070,0900173070,Stamford town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919083430,0900183430,Weston town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919083500,0900183500,Westport town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919086370,0900186370,Wilton town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0919063480,0900163480,Redding town,09001,Fairfield County,09190,Western Connecticut Planning Region
+0911012270,0900312270,Canton town,09003,Hartford County,09110,Capitol Planning Region
+0911032640,0900332640,Granby town,09003,Hartford County,09110,Capitol Planning Region
+0911045820,0900345820,Marlborough town,09003,Hartford County,09110,Capitol Planning Region
+0911002060,0900302060,Avon town,09003,Hartford County,09110,Capitol Planning Region
+0911004300,0900304300,Berlin town,09003,Hartford County,09110,Capitol Planning Region
+0911005910,0900305910,Bloomfield town,09003,Hartford County,09110,Capitol Planning Region
+0911022070,0900322070,East Granby town,09003,Hartford County,09110,Capitol Planning Region
+0911022630,0900322630,East Hartford town,09003,Hartford County,09110,Capitol Planning Region
+0911025990,0900325990,Enfield town,09003,Hartford County,09110,Capitol Planning Region
+0911027600,0900327600,Farmington town,09003,Hartford County,09110,Capitol Planning Region
+0911031240,0900331240,Glastonbury town,09003,Hartford County,09110,Capitol Planning Region
+0911037070,0900337070,Hartford town,09003,Hartford County,09110,Capitol Planning Region
+0911044700,0900344700,Manchester town,09003,Hartford County,09110,Capitol Planning Region
+0911050440,0900350440,New Britain town,09003,Hartford County,09110,Capitol Planning Region
+0911052140,0900352140,Newington town,09003,Hartford County,09110,Capitol Planning Region
+0911060120,0900360120,Plainville town,09003,Hartford County,09110,Capitol Planning Region
+0911068940,0900368940,Simsbury town,09003,Hartford County,09110,Capitol Planning Region
+0911070550,0900370550,Southington town,09003,Hartford County,09110,Capitol Planning Region
+0911071390,0900371390,South Windsor town,09003,Hartford County,09110,Capitol Planning Region
+0911082590,0900382590,West Hartford town,09003,Hartford County,09110,Capitol Planning Region
+0911084900,0900384900,Wethersfield town,09003,Hartford County,09110,Capitol Planning Region
+0911087000,0900387000,Windsor town,09003,Hartford County,09110,Capitol Planning Region
+0911087070,0900387070,Windsor Locks town,09003,Hartford County,09110,Capitol Planning Region
+0911024800,0900324800,East Windsor town,09003,Hartford County,09110,Capitol Planning Region
+0911065370,0900365370,Rocky Hill town,09003,Hartford County,09110,Capitol Planning Region
+0911074540,0900374540,Suffield town,09003,Hartford County,09110,Capitol Planning Region
+0914008490,0900308490,Bristol town,09003,Hartford County,09140,Naugatuck Valley Planning Region
+0916010100,0900310100,Burlington town,09003,Hartford County,09160,Northwest Hills Planning Region
+0916037140,0900337140,Hartland town,09003,Hartford County,09160,Northwest Hills Planning Region
+0914075730,0900575730,Thomaston town,09005,Litchfield County,09140,Naugatuck Valley Planning Region
+0914080490,0900580490,Watertown town,09005,Litchfield County,09140,Naugatuck Valley Planning Region
+0914087910,0900587910,Woodbury town,09005,Litchfield County,09140,Naugatuck Valley Planning Region
+0914060750,0900560750,Plymouth town,09005,Litchfield County,09140,Naugatuck Valley Planning Region
+0914004930,0900504930,Bethlehem town,09005,Litchfield County,09140,Naugatuck Valley Planning Region
+0916043370,0900543370,Litchfield town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916051350,0900551350,New Hartford town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916053470,0900553470,Norfolk town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916054030,0900554030,North Canaan town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916067960,0900567960,Sharon town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916076570,0900576570,Torrington town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916079510,0900579510,Warren town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916079720,0900579720,Washington town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916086440,0900586440,Winchester town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916002760,0900502760,Barkhamsted town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916065930,0900565930,Roxbury town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916066420,0900566420,Salisbury town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916010940,0900510940,Canaan town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916016050,0900516050,Colebrook town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916017240,0900517240,Cornwall town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916032290,0900532290,Goshen town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916037280,0900537280,Harwinton town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916040290,0900540290,Kent town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0916049460,0900549460,Morris town,09005,Litchfield County,09160,Northwest Hills Planning Region
+0919052630,0900552630,New Milford town,09005,Litchfield County,09190,Western Connecticut Planning Region
+0919008210,0900508210,Bridgewater town,09005,Litchfield County,09190,Western Connecticut Planning Region
+0913081680,0900781680,Westbrook town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913000000,0900700000,County subdivisions not defined,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913019130,0900719130,Deep River town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913022280,0900722280,East Haddam town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913022490,0900722490,East Hampton town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913026270,0900726270,Essex town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913035230,0900735230,Haddam town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913040710,0900740710,Killingworth town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913047080,0900747080,Middlefield town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913057320,0900757320,Old Saybrook town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913061800,0900761800,Portland town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913047360,0900747360,Middletown town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913014300,0900714300,Chester town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913018080,0900718080,Cromwell town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913020810,0900720810,Durham town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0913015350,0900715350,Clinton town,09007,Middlesex County,09130,Lower Connecticut River Valley Planning Region
+0914014160,0900914160,Cheshire town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914019550,0900919550,Derby town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914067610,0900967610,Seymour town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914049950,0900949950,Naugatuck town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914087560,0900987560,Wolcott town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914003250,0900903250,Beacon Falls town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914046940,0900946940,Middlebury town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914080070,0900980070,Waterbury town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914058300,0900958300,Oxford town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914069640,0900969640,Southbury town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914062290,0900962290,Prospect town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0914001220,0900901220,Ansonia town,09009,New Haven County,09140,Naugatuck Valley Planning Region
+0917022910,0900922910,East Haven town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917087700,0900987700,Woodbridge town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917035650,0900935650,Hamden town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917046520,0900946520,Meriden town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917052070,0900952070,New Haven town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917053890,0900953890,North Branford town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917054870,0900954870,North Haven town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917057600,0900957600,Orange town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917078740,0900978740,Wallingford town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917082870,0900982870,West Haven town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917047535,0900947535,Milford town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917000000,0900900000,County subdivisions not defined,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917044560,0900944560,Madison town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917004580,0900904580,Bethany town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917007310,0900907310,Branford town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0917034950,0900934950,Guilford town,09009,New Haven County,09170,South Central Connecticut Planning Region
+0913044210,0901144210,Lyme town,09011,New London County,09130,Lower Connecticut River Valley Planning Region
+0913057040,0901157040,Old Lyme town,09011,New London County,09130,Lower Connecticut River Valley Planning Region
+0915078600,0901178600,Voluntown town,09011,New London County,09150,Northeastern Connecticut Planning Region
+0918006820,0901106820,Bozrah town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918015910,0901115910,Colchester town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918023400,0901123400,East Lyme town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918029910,0901129910,Franklin town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918033900,0901133900,Griswold town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918034250,0901134250,Groton town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918048900,0901148900,Montville town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918055500,0901155500,North Stonington town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918056270,0901156270,Norwich town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918062150,0901162150,Preston town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918066210,0901166210,Salem town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918071670,0901171670,Sprague town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918080280,0901180280,Waterford town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918000000,0901100000,County subdivisions not defined,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918042390,0901142390,Lebanon town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918043230,0901143230,Lisbon town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918042600,0901142600,Ledyard town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918073770,0901173770,Stonington town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0918052350,0901152350,New London town,09011,New London County,09180,Southeastern Connecticut Planning Region
+0911006260,0901306260,Bolton town,09013,Tolland County,09110,Capitol Planning Region
+0911025360,0901325360,Ellington town,09013,Tolland County,09110,Capitol Planning Region
+0911037910,0901337910,Hebron town,09013,Tolland County,09110,Capitol Planning Region
+0911069220,0901369220,Somers town,09013,Tolland County,09110,Capitol Planning Region
+0911072090,0901372090,Stafford town,09013,Tolland County,09110,Capitol Planning Region
+0911076290,0901376290,Tolland town,09013,Tolland County,09110,Capitol Planning Region
+0911078250,0901378250,Vernon town,09013,Tolland County,09110,Capitol Planning Region
+0911085950,0901385950,Willington town,09013,Tolland County,09110,Capitol Planning Region
+0911001080,0901301080,Andover town,09013,Tolland County,09110,Capitol Planning Region
+0911016400,0901316400,Columbia town,09013,Tolland County,09110,Capitol Planning Region
+0911017800,0901317800,Coventry town,09013,Tolland County,09110,Capitol Planning Region
+0911044910,0901344910,Mansfield town,09013,Tolland County,09110,Capitol Planning Region
+0915077830,0901377830,Union town,09013,Tolland County,09150,Northeastern Connecticut Planning Region
+0915036000,0901536000,Hampton town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915073420,0901573420,Sterling town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915075870,0901575870,Thompson town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915088190,0901588190,Woodstock town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915062710,0901562710,Putnam town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915040500,0901540500,Killingly town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915001430,0901501430,Ashford town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915009190,0901509190,Brooklyn town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915012130,0901512130,Canterbury town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915013810,0901513810,Chaplin town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915021860,0901521860,Eastford town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915059980,0901559980,Plainfield town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915061030,0901561030,Pomfret town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0915067400,0901567400,Scotland town,09015,Windham County,09150,Northeastern Connecticut Planning Region
+0918086790,0901586790,Windham town,09015,Windham County,09180,Southeastern Connecticut Planning Region

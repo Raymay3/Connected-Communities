@@ -1,0 +1,32 @@
+column,description,numerator,denominator
+pct_no_computer,No computing device of any kind,B28001_011,B28001_001
+pct_no_desktop_laptop,No desktop or laptop,B28001_001 + -B28001_003,B28001_001
+pct_smartphone_only,Smartphone is the only computing device,B28001_006,B28001_001
+pct_no_internet_subscription,No home internet subscription (incl. access without a subscription),B28002_012 + B28002_013,B28002_001
+pct_no_internet_access,No internet access at all,B28002_013,B28002_001
+pct_cellular_only,Cellular data plan is the only subscription,B28002_006,B28002_001
+pct_broadband_any,Broadband of any type,B28002_004,B28002_001
+pct_wired_broadband,"Cable, fiber optic or DSL subscription",B28002_007,B28002_001
+pct_satellite,Satellite internet subscription,B28002_009,B28002_001
+pct_computer_no_internet,Has a computer but no internet subscription,B28003_005,B28003_001
+pct_lowinc_no_internet,Households under $35k income with no internet subscription (affordability),B28004_005 + B28004_009 + B28004_013,B28004_002 + B28004_006 + B28004_010
+pct_hh_income_lt35k,"Household income under $35,000",B28004_002 + B28004_006 + B28004_010,B28004_001
+pct_persons_no_computer,Persons in households with no computer,B28008_010,B28008_001
+pct_age65_no_internet,Persons 65+ with no internet subscription or no computer,B28005_018 + B28005_019,B28005_014
+pct_lths_no_broadband,"Adults 25+ without a high school diploma and no broadband (dial-up, none, or no computer)",B28006_004 + B28006_006 + B28006_007,B28006_002
+pct_below_poverty,Income below the poverty level,C17002_002 + C17002_003,C17002_001
+pct_below_200pct_poverty,Income below 200% of poverty,C17002_002 + C17002_003 + C17002_004 + C17002_005 + C17002_006 + C17002_007,C17002_001
+pct_snap,Households receiving SNAP,B22003_002,B22003_001
+unemployment_rate,Unemployed share of civilian labor force,B23025_005,B23025_003
+pct_no_hs_diploma,Adults 25+ without a high school diploma,B15003_002 + B15003_003 + B15003_004 + B15003_005 + B15003_006 + B15003_007 + B15003_008 + B15003_009 + B15003_010 + B15003_011 + B15003_012 + B15003_013 + B15003_014 + B15003_015 + B15003_016,B15003_001
+pct_bachelors_plus,Adults 25+ with a bachelor's degree or higher,B15003_022 + B15003_023 + B15003_024 + B15003_025,B15003_001
+pct_renter,Renter-occupied households,B25003_003,B25003_001
+pct_limited_english_hh,Limited-English-speaking households,C16002_004 + C16002_007 + C16002_010 + C16002_013,C16002_001
+pct_age65plus,Population aged 65+,B01001_020 + B01001_021 + B01001_022 + B01001_023 + B01001_024 + B01001_025 + B01001_044 + B01001_045 + B01001_046 + B01001_047 + B01001_048 + B01001_049,B01001_001
+pct_disability,Civilian noninstitutionalized population with a disability,B18101_004 + B18101_007 + B18101_010 + B18101_013 + B18101_016 + B18101_019 + B18101_023 + B18101_026 + B18101_029 + B18101_032 + B18101_035 + B18101_038,B18101_001
+pop_total,ACS B01003_001,B01003_001,
+households,ACS B28002_001,B28002_001,
+median_age,ACS B01002_001,B01002_001,
+median_hh_income,ACS B19013_001,B19013_001,
+gini_index,ACS B19083_001,B19083_001,
+median_gross_rent,ACS B25064_001,B25064_001,

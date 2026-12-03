@@ -1,0 +1,5 @@
+# Analysis and figures. The download scripts use only the Python standard library.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+openpyxl>=3.1  # lets pandas read the PIAAC .xlsx

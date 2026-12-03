@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Any env file holding credentials (e.g. fcc.env); .env.example is not matched
+*.env
+
+# Project data: raw and intermediate files are large and kept out of git
+data/raw/
+data/interim/
+
+# Kept local only
+scripts/
+figures/
+.env.example
