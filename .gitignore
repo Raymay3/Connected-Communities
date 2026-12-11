@@ -228,5 +228,5 @@ data/interim/
 
 # Kept local only
 scripts/
-figures/
+/figures/
 .env.example
