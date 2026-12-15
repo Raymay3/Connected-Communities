@@ -13,7 +13,7 @@ Only the processed tables in `data/processed/` are in git. Raw downloads are kep
 | IMLS Public Libraries Survey (PLS) | Library locations | FY 2024 | https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls |
 | NCES IPEDS Directory | College locations and Carnegie Classification | 2024–25 | https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx |
 | Carnegie Research Activity Designations | R1 / R2 / RCU definitions | 2025 | https://carnegieclassifications.acenet.edu/carnegie-classification/classification-methodology/2025-research-activity-designations/ |
-| Purdue Digital Divide Index (DDI) | Model target | 2018 release | https://pcrd.purdue.edu/ddi |
+| Purdue Digital Divide Index (DDI) | Model target (2024 release) | 2018–2024 releases | https://pcrd.purdue.edu/ddi |
 | Census 2020 population centers | Population-weighted block-group centers for distances | 2020 | https://www.census.gov/geographies/reference-files/time-series/geo/centers-population.html |
 | Census CBSA delineation | County → metro/micro area | 2023 | https://www.census.gov/geographies/reference-files/time-series/demo/metro-micro/delineation-files.html |
 
@@ -32,7 +32,7 @@ Connecticut uses its 8 old counties (`09001`–`09015`).
 | `model_county_features.csv` | Modeling features plus the DDI target |
 | `model_county_features_scaled.csv` | The same features, standardized |
 | `model_feature_dictionary.csv` | Each modeling feature's group, unit, source and DDI overlap |
-| `ddi_county.csv` | Purdue DDI scores and inputs |
+| `ddi_county.csv` | Purdue DDI scores and inputs, one row per county per release (2018–2024) |
 | `acs_2024_5yr_county.csv`, `acs_2024_5yr_nation_state.csv`, `acs_2024_5yr_dictionary.csv` | ACS indicators and their definitions |
 | `btos_ai_by_geo.csv` | BTOS AI use by nation, state and metro |
 | `library_outlets.csv`, `library_access_county.csv` | Libraries and distance to the nearest one |
